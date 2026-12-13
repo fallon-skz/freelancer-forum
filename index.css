@@ -1,0 +1,21 @@
+div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+table {
+  width: 80%;
+  max-width: 600px;
+  border: 1px solid black;
+}
+#FreelancerRows {
+  border: 1px solid black;
+}
